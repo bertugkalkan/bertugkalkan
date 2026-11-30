@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/header.svg" alt="Bertuğ Kalkan — Software Engineer, Robotics & Autonomous Systems" width="100%" />
+  <img src="./assets/hero.svg" alt="Bertuğ Kalkan — Software Engineer, Robotics & Autonomous Systems" width="100%" />
 </div>
 
 <br />
@@ -35,15 +35,21 @@
 
 ### Featured Projects
 
-| Project | Domain | Description | Stack |
-| :--- | :---: | :--- | :--- |
-| **[3d-emlakcim](https://github.com/bertugkalkan/3d-emlakcim)** | `3D Web` | Interactive 4-stage architectural real estate showcase (*Vespera Bosphorus v3*) | `TypeScript` `React` `Three.js` `Vite` |
-| **whatsapp-ai** *(Private)* | `AI Assistant` | Autonomous local WhatsApp assistant with per-contact style profiling, multimodal understanding & web dashboard | `Node.js` `Baileys` `Gemini API` |
-| **[FRC-2026-10470-Robot-Code](https://github.com/bertugkalkan/FRC-2026-10470-Robot-Code)** | `Robotics` | 2026 FRC competition robot codebase for **A³ Robotics (#10470)** | `Java` `WPILib` |
-| **[FRC-10470-VisionProcessing](https://github.com/bertugkalkan/FRC-10470-VisionProcessing)** | `Vision` | Real-time object detection & vision pipeline for **A³ Robotics (#10470)** | `Python` `YOLO` |
-| **[siha](https://github.com/bertugkalkan/siha)** | `UAV / AI` | Combat UAV aerial target detection and SORT multi-object tracking | `Python` `YOLOv8` `SORT` |
-| **[aaal-envanter](https://github.com/bertugkalkan/aaal-envanter)** | `Full-Stack` | Inventory management platform built for school robotics & lab operations | `Next.js` `TypeScript` `Docker` |
-| **[Asfaaalt-Telemetri](https://github.com/bertugkalkan/Asfaaalt-Telemetri)** | `Telemetry` | Real-time vehicle telemetry and web monitoring dashboard | `Arduino` `IoT` `Web` |
+<div align="center">
+  <img src="./assets/projects.svg" alt="Featured Projects" width="100%" />
+</div>
+
+<p align="center">
+  <sub>
+    Repositories:
+    <a href="https://github.com/bertugkalkan/3d-emlakcim">3d-emlakcim</a> ·
+    <a href="https://github.com/bertugkalkan/FRC-2026-10470-Robot-Code">FRC-2026-10470-Robot-Code</a> ·
+    <a href="https://github.com/bertugkalkan/FRC-10470-VisionProcessing">FRC-10470-VisionProcessing</a> ·
+    <a href="https://github.com/bertugkalkan/siha">siha</a> ·
+    <a href="https://github.com/bertugkalkan/aaal-envanter">aaal-envanter</a> ·
+    <a href="https://github.com/bertugkalkan/Asfaaalt-Telemetri">Asfaaalt-Telemetri</a>
+  </sub>
+</p>
 
 <br />
 
