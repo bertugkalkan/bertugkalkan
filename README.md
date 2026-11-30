@@ -53,9 +53,8 @@
 
 <br />
 
-### GitHub Activity
+### Most Used Languages
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=bertugkalkan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=F59E0B&text_color=E2E8F0" alt="Bertuğ Kalkan's GitHub stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bertugkalkan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0" alt="Top Languages" />
+  <img width="540" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bertugkalkan&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0" alt="Most Used Languages" />
 </div>
