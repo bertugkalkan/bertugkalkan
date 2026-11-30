@@ -1,0 +1,55 @@
+<svg width="860" height="118" viewBox="0 0 860 118" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="barClip">
+      <rect x="28" y="48" width="804" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .title { font: 700 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #F8FAFC; }
+    .sub { font: 600 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #64748B; letter-spacing: 0.6px; }
+    .lbl { font: 600 11.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #E2E8F0; }
+    .pct { font: 500 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #94A3B8; }
+  </style>
+
+  <!-- Unified Card Surface -->
+  <rect x="0.5" y="0.5" width="859" height="117" rx="12" fill="#0F172A" stroke="#1E293B"/>
+  <rect x="0.5" y="18" width="3.5" height="82" rx="1.75" fill="#38BDF8"/>
+
+  <!-- Header -->
+  <text x="28" y="32" class="title">Language Distribution</text>
+  <text x="832" y="32" text-anchor="end" class="sub">ACROSS ALL REPOSITORIES</text>
+
+  <!-- Horizontal Stacked Bar (width=804, x=28..832) -->
+  <g clip-path="url(#barClip)">
+    <rect x="28" y="48" width="503" height="10" fill="#38BDF8"/>
+    <rect x="531" y="48" width="144" height="10" fill="#FACC15"/>
+    <rect x="675" y="48" width="58" height="10" fill="#10B981"/>
+    <rect x="733" y="48" width="43" height="10" fill="#A78BFA"/>
+    <rect x="776" y="48" width="31" height="10" fill="#FB7185"/>
+    <rect x="807" y="48" width="20" height="10" fill="#F59E0B"/>
+    <rect x="827" y="48" width="5" height="10" fill="#64748B"/>
+  </g>
+
+  <!-- Single-Row Horizontal Legend -->
+  <circle cx="33" cy="84" r="4.5" fill="#38BDF8"/>
+  <text x="44" y="88" class="lbl">TypeScript <tspan class="pct">62.6%</tspan></text>
+
+  <circle cx="168" cy="84" r="4.5" fill="#FACC15"/>
+  <text x="179" y="88" class="lbl">JavaScript <tspan class="pct">17.9%</tspan></text>
+
+  <circle cx="302" cy="84" r="4.5" fill="#10B981"/>
+  <text x="313" y="88" class="lbl">Python <tspan class="pct">7.2%</tspan></text>
+
+  <circle cx="412" cy="84" r="4.5" fill="#A78BFA"/>
+  <text x="423" y="88" class="lbl">CSS <tspan class="pct">5.4%</tspan></text>
+
+  <circle cx="500" cy="84" r="4.5" fill="#FB7185"/>
+  <text x="511" y="88" class="lbl">HTML <tspan class="pct">3.8%</tspan></text>
+
+  <circle cx="596" cy="84" r="4.5" fill="#F59E0B"/>
+  <text x="607" y="88" class="lbl">Java <tspan class="pct">2.5%</tspan></text>
+
+  <circle cx="690" cy="84" r="4.5" fill="#64748B"/>
+  <text x="701" y="88" class="lbl">C++ &amp; Docker <tspan class="pct">0.6%</tspan></text>
+</svg>
