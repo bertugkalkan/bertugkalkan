@@ -53,8 +53,6 @@
 
 <br />
 
-### Most Used Languages
-
 <div align="center">
-  <img width="540" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bertugkalkan&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0" alt="Most Used Languages" />
+  <img src="./assets/languages.svg" alt="Language Distribution Across All Repositories" width="100%" />
 </div>
