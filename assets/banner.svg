@@ -1,78 +1,49 @@
-<svg width="860" height="210" viewBox="0 0 860 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="860" height="200" viewBox="0 0 860 200" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="860" y2="210" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B101B"/>
-      <stop offset="55%" stop-color="#111827"/>
-      <stop offset="100%" stop-color="#0D1321"/>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="860" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#161B22"/>
     </linearGradient>
-    <linearGradient id="accentLine" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
-      <stop offset="30%" stop-color="#38BDF8"/>
-      <stop offset="70%" stop-color="#F59E0B"/>
-      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
-    </linearGradient>
-    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 40) rotate(25) scale(340 160)">
-      <stop stop-color="#38BDF8" stop-opacity="0.18"/>
-      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glowAmber" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(730 170) rotate(-20) scale(280 140)">
-      <stop stop-color="#F59E0B" stop-opacity="0.14"/>
-      <stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
-    </radialGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.8"/>
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#21262D" stroke-width="0.75"/>
     </pattern>
   </defs>
 
   <style>
-    .title { font: 700 36px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #F8FAFC; letter-spacing: -0.5px; }
-    .subtitle { font: 400 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #94A3B8; }
-    .mono { font: 600 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; letter-spacing: 0.8px; }
-    .pill-text { font: 600 11px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #E2E8F0; }
-    @keyframes pulse {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.35; }
-    }
-    @keyframes scan {
-      0% { transform: translateX(-180px); }
-      100% { transform: translateX(860px); }
-    }
-    .dot-live { animation: pulse 2.2s ease-in-out infinite; }
-    .scan-bar { animation: scan 5.5s linear infinite; }
+    .title { font: 700 34px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #F0F6FC; letter-spacing: -0.5px; }
+    .subtitle { font: 400 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #8B949E; }
+    .meta { font: 600 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; letter-spacing: 0.8px; }
+    .pill-text { font: 500 11.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #C9D1D9; }
   </style>
 
-  <!-- Base & Grid -->
-  <rect width="860" height="210" rx="14" fill="url(#bgGrad)"/>
-  <rect width="860" height="210" rx="14" fill="url(#grid)" opacity="0.7"/>
-  <rect width="860" height="210" rx="14" fill="url(#glowCyan)"/>
-  <rect width="860" height="210" rx="14" fill="url(#glowAmber)"/>
-  <rect x="0.5" y="0.5" width="859" height="209" rx="13.5" stroke="#1E293B"/>
+  <!-- Clean Editorial Dark Surface -->
+  <rect width="860" height="200" rx="12" fill="url(#bgGrad)"/>
+  <rect width="860" height="200" rx="12" fill="url(#grid)" opacity="0.55"/>
+  <rect x="0.5" y="0.5" width="859" height="199" rx="11.5" stroke="#30363D"/>
 
-  <!-- Animated Top Accent -->
-  <rect x="0" y="0" width="860" height="2.5" rx="1" fill="url(#accentLine)"/>
-  <rect class="scan-bar" x="0" y="0" width="140" height="2.5" fill="#7DD3FC" opacity="0.75"/>
+  <!-- Subtle Left Accent Bar -->
+  <rect x="0" y="28" width="3.5" height="144" rx="1.75" fill="#38BDF8"/>
 
-  <!-- Top Status Row -->
-  <circle class="dot-live" cx="44" cy="40" r="4" fill="#10B981"/>
-  <text x="56" y="44" class="mono" fill="#34D399">SYSTEMS ONLINE · ANKARA, TURKEY</text>
+  <!-- Top Row -->
+  <text x="36" y="42" class="meta" fill="#8B949E">ANKARA, TURKEY</text>
 
-  <rect x="615" y="27" width="205" height="24" rx="12" fill="#1E293B" stroke="#334155"/>
-  <text x="717.5" y="43" text-anchor="middle" class="mono" fill="#38BDF8">PRESIDENT · 4× SOFTWARE CAPTAIN</text>
+  <rect x="598" y="25" width="226" height="24" rx="6" fill="#21262D" stroke="#30363D"/>
+  <text x="711" y="41" text-anchor="middle" class="meta" fill="#38BDF8">PRESIDENT · 4× SOFTWARE CAPTAIN</text>
 
   <!-- Main Heading -->
-  <text x="40" y="102" class="title">Bertuğ Kalkan</text>
-  <text x="40" y="130" class="subtitle">Software Engineer · Robotics, Autonomous Aviation &amp; Interactive 3D Web</text>
+  <text x="36" y="94" class="title">Bertuğ Kalkan</text>
+  <text x="36" y="122" class="subtitle">Software Engineer · Robotics, Autonomous Systems &amp; Interactive 3D Web</text>
 
-  <!-- Bottom Focus Pills -->
-  <rect x="40" y="154" width="148" height="28" rx="7" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45"/>
-  <text x="114" y="172" text-anchor="middle" class="pill-text">FRC Robotics #10470</text>
+  <!-- Bottom Domain Tags -->
+  <rect x="36" y="146" width="136" height="28" rx="6" fill="#161B22" stroke="#30363D"/>
+  <text x="104" y="164" text-anchor="middle" class="pill-text">FRC Robotics #10470</text>
 
-  <rect x="198" y="154" width="152" height="28" rx="7" fill="#0F172A" stroke="#F59E0B" stroke-opacity="0.45"/>
-  <text x="274" y="172" text-anchor="middle" class="pill-text">TEKNOFEST UAV &amp; EV</text>
+  <rect x="182" y="146" width="150" height="28" rx="6" fill="#161B22" stroke="#30363D"/>
+  <text x="257" y="164" text-anchor="middle" class="pill-text">TEKNOFEST UAV &amp; EV</text>
 
-  <rect x="360" y="154" width="142" height="28" rx="7" fill="#0F172A" stroke="#10B981" stroke-opacity="0.45"/>
-  <text x="431" y="172" text-anchor="middle" class="pill-text">Computer Vision &amp; AI</text>
+  <rect x="342" y="146" width="142" height="28" rx="6" fill="#161B22" stroke="#30363D"/>
+  <text x="413" y="164" text-anchor="middle" class="pill-text">Computer Vision &amp; AI</text>
 
-  <rect x="512" y="154" width="138" height="28" rx="7" fill="#0F172A" stroke="#60A5FA" stroke-opacity="0.45"/>
-  <text x="581" y="172" text-anchor="middle" class="pill-text">Full-Stack &amp; 3D Web</text>
+  <rect x="494" y="146" width="136" height="28" rx="6" fill="#161B22" stroke="#30363D"/>
+  <text x="562" y="164" text-anchor="middle" class="pill-text">Full-Stack &amp; 3D Web</text>
 </svg>
