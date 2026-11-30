@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Bertuğ Kalkan — Software Engineer, Robotics & Autonomous Systems" width="100%" />
+  <img src="./assets/banner.svg?v=2" alt="Bertuğ Kalkan — Software Engineer, Robotics & Autonomous Systems" width="100%" />
 </div>
 
 <br />
