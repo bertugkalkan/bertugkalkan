@@ -38,6 +38,7 @@
 | Project | Domain | Description | Stack |
 | :--- | :---: | :--- | :--- |
 | **[3d-emlakcim](https://github.com/bertugkalkan/3d-emlakcim)** | `3D Web` | Interactive 4-stage architectural real estate showcase (*Vespera Bosphorus v3*) | `TypeScript` `React` `Three.js` `Vite` |
+| **whatsapp-ai** *(Private)* | `AI Assistant` | Autonomous local WhatsApp assistant with per-contact style profiling, multimodal understanding & web dashboard | `Node.js` `Baileys` `Gemini API` |
 | **[FRC-2026-10470-Robot-Code](https://github.com/bertugkalkan/FRC-2026-10470-Robot-Code)** | `Robotics` | 2026 FRC competition robot codebase for **A³ Robotics (#10470)** | `Java` `WPILib` |
 | **[FRC-10470-VisionProcessing](https://github.com/bertugkalkan/FRC-10470-VisionProcessing)** | `Vision` | Real-time object detection & vision pipeline for **A³ Robotics (#10470)** | `Python` `YOLO` |
 | **[siha](https://github.com/bertugkalkan/siha)** | `UAV / AI` | Combat UAV aerial target detection and SORT multi-object tracking | `Python` `YOLOv8` `SORT` |
